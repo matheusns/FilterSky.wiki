@@ -1,5 +1,3 @@
-# FilterSky
-
 
 <div align="center"><img src="https://github.com/matheusns/FilterSky/blob/master/images/filter_logo.png"></div> 
 
