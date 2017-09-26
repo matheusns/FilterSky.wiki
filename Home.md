@@ -1,8 +1,9 @@
+<p align="center">
+    <font size="50">FilterSky</font>
+</p>
+
 <div align="center"><img src="https://github.com/matheusns/FilterSky/blob/master/images/filter_logo.png"></div> 
 
-<p align="center">
-    <b><font size="50">FilterSky</font></b>
-</p>
 
 <p align="justify">
 FilterSky is opensource software designed to assist students and professors in the simulation of digital filters applied to industrial systems and processes.
